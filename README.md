@@ -1,4 +1,154 @@
- 
+[README.md](https://github.com/user-attachments/files/35769722/README.md)
+
+
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Sifat049/Sifat049/main/banner.svg" width="100%" alt="Sifat banner"/>
+
+<a href="https://github.com/Sifat049">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2600&pause=900&color=14B8D4&center=true&vCenter=true&width=720&height=44&lines=%3E+solving+problems+one+commit+at+a+time;%3E+DSA+%2B+competitive+programming+addict;%3E+Django+backend+in+progress;%3E+AI+%2F+RAG+security+researcher+(FYDP);%3E+open+to+AI+%2F+data+science+internships" alt="typing"/>
+</a>
+
+<br/><br/>
+
+<p align="center">
+<a href="https://sifat049.github.io/"><b>🌐&nbsp;Portfolio</b></a>
+&nbsp;&nbsp;│&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/md-mishkatul-bary"><b>💼&nbsp;LinkedIn</b></a>
+&nbsp;&nbsp;│&nbsp;&nbsp;
+<a href="mailto:mishkat049@gmail.com"><b>✉️&nbsp;Email</b></a>
+&nbsp;&nbsp;│&nbsp;&nbsp;
+<a href="https://github.com/Sifat049?tab=repositories"><b>💻&nbsp;Repositories</b></a>
+</p>
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=Sifat049&label=PROFILE+VIEWS&color=0d1117&labelColor=0d1117&style=flat-square" alt="views"/>
+<img src="https://img.shields.io/github/followers/Sifat049?label=FOLLOWERS&style=flat-square&color=0d1117&labelColor=161b22" alt="followers"/>
+<img src="https://img.shields.io/badge/DHAKA-UTC%2B6-0d1117?style=flat-square&labelColor=161b22" alt="location"/>
+
+</div>
+
+<br/>
+
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1&pause=1000&color=8B5CF6&center=true&vCenter=true&repeat=false&width=560&height=52&lines=About+Me" alt="About Me"/></div>
+
+<table align="center" width="100%">
+<tr>
+<td width="62%" valign="top">
+<b>👤 About</b><br/><br/>
+🎓 &nbsp;CSE student, <b>United International University</b>, 4th year<br/>
+🧩 &nbsp;Love <b>DSA, competitive programming</b> and problem solving<br/>
+🛠️ &nbsp;Learning <b>backend development</b> (Python, Django), sharpening <b>C++ and Java</b><br/>
+🤖 &nbsp;Final-year project: <b>data-poisoning detection in multilingual RAG</b><br/>
+🎯 &nbsp;Looking for an <b>AI / data science internship or fresher role</b><br/>
+⏳ &nbsp;<i>May be slow to respond, but I always reply.</i>
+</td>
+<td width="38%" valign="top">
+<b>📡 Status</b><br/><br/>
+🟢 &nbsp;Open to opportunities<br/>
+📍 &nbsp;Dhaka, Bangladesh (UTC+6)<br/>
+🌱 &nbsp;Building course projects<br/>
+📚 &nbsp;Reading papers for FYDP<br/>
+💬 &nbsp;Bangla · English
+</td>
+</tr>
+</table>
+
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1&pause=1000&color=14B8D4&center=true&vCenter=true&repeat=false&width=560&height=52&lines=Tech+Arsenal" alt="Tech Arsenal"/></div>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,django,js,ts,html,css,sqlite&theme=dark" alt="stack"/><br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,mac&theme=dark" alt="tools"/>
+</p>
+
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1&pause=1000&color=8B5CF6&center=true&vCenter=true&repeat=false&width=560&height=52&lines=Featured+Projects" alt="Featured Projects"/></div>
+
+<table align="center" width="100%">
+<tr>
+<td width="50%" valign="top">
+<h3>🏢 <a href="https://github.com/Sifat049/Corporate_Training_System_Web_Lab_Project">Corporate Training System</a></h3>
+Full Django platform with 4 roles (Admin, HR, Trainer, Employee): quizzes with auto-grading, certificates, reports, calendar, audit log and dark mode. 116 automated tests.<br/><br/>
+<img src="https://skillicons.dev/icons?i=django,sqlite,js&theme=dark" height="30"/>
+</td>
+<td width="50%" valign="top">
+<h3>🏎️ <a href="https://github.com/Sifat049/Neon-Rush">Neon Rush</a></h3>
+3D anti-gravity arcade racing game that runs in the browser.<br/><br/><br/><br/>
+<img src="https://skillicons.dev/icons?i=ts&theme=dark" height="30"/>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>♻️ <a href="https://github.com/Sifat049/Garbage-Classification-AI-LAB-Project">Garbage Classification AI</a></h3>
+AI lab project that classifies garbage images.<br/><br/>
+<img src="https://skillicons.dev/icons?i=python&theme=dark" height="30"/>
+</td>
+<td width="50%" valign="top">
+<h3>📚 <a href="https://github.com/Sifat049/SPL">SPL</a> · 🌐 <a href="https://github.com/Sifat049/Sifat049.github.io">Portfolio</a></h3>
+Structured Programming Language course project in C, and my personal portfolio website.<br/><br/>
+<img src="https://skillicons.dev/icons?i=c,js&theme=dark" height="30"/>
+</td>
+</tr>
+</table>
+
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1&pause=1000&color=FF2E88&center=true&vCenter=true&repeat=false&width=560&height=52&lines=Game+Zone+%F0%9F%8E%AE" alt="Game Zone"/></div>
+
+<p align="center">
+<a href="https://github.com/Sifat049/Neon-Rush"><img src="https://raw.githubusercontent.com/Sifat049/Sifat049/main/neon-rush.svg" width="100%" alt="Neon Rush"/></a>
+</p>
+<p align="center">
+<img src="https://raw.githubusercontent.com/Sifat049/Sifat049/main/snake-game.svg" width="100%" alt="Snake auto-play"/>
+</p>
+
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1&pause=1000&color=14B8D4&center=true&vCenter=true&repeat=false&width=620&height=52&lines=Contribution+Snake+%F0%9F%90%8D" alt="Snake"/></div>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/Sifat049/Sifat049/output/snake-neon.svg" alt="contribution snake" width="100%"/>
+</p>
+
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1&pause=1000&color=8B5CF6&center=true&vCenter=true&repeat=false&width=560&height=52&lines=Activity" alt="Activity"/></div>
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=Sifat049&theme=tokyonight&hide_border=true&border_radius=12" alt="streak"/>
+</p>
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sifat049&theme=react-dark&hide_border=true&bg_color=0d1117&color=14b8d4&line=8b5cf6&point_color=ffffff&area=true&area_color=5b5bf0" width="96%" alt="activity graph"/>
+</p>
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="quote"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14b8d4,50:5b5bf0,100:0b0f1f&height=120&section=footer" width="100%" alt="footer"/>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ <!--
 
 
 <div align="center">
