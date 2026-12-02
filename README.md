@@ -96,6 +96,8 @@ Structured Programming Language course project in C, and my personal portfolio w
 <img src="https://raw.githubusercontent.com/Sifat049/Sifat049/output/snake-neon.svg" alt="contribution snake" width="100%"/>
 </p>
 
+🐍 Contribution Snake
+<p align="center"> <img src="https://raw.githubusercontent.com/Sifat049/Sifat049/output/github-contribution-grid-snake-dark.svg" /> </p>
 <div align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1&pause=1000&color=8B5CF6&center=true&vCenter=true&repeat=false&width=560&height=52&lines=Activity" alt="Activity"/></div>
 
 <p align="center">
@@ -191,8 +193,7 @@ diff
 <p align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sifat049&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" /> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sifat049&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" /> </p> <p align="center"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sifat049&theme=tokyonight&hide_border=true&background=0D1117" /> </p> <p align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sifat049&bg_color=0D1117&color=00ff88&line=00F7FF&point=ff00e5&area=true&hide_border=true" /> </p>
 📌 Featured Projects (Stable)
 <p align="center"> <a href="https://github.com/Sifat049/C-Programming"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=Sifat049&repo=C-Programming&theme=tokyonight&hide_border=true&bg_color=0D1117" /> </a> <a href="https://github.com/Sifat049/SPL"> <img src="https://github-readme-stats.vercel.app/api/pin/?username=Sifat049&repo=SPL&theme=tokyonight&hide_border=true&bg_color=0D1117" /> </a> </p>
-🐍 Contribution Snake
-<p align="center"> <img src="https://raw.githubusercontent.com/Sifat049/Sifat049/output/github-contribution-grid-snake-dark.svg" /> </p>
+
 
 ## 🏆 Achievements
 
