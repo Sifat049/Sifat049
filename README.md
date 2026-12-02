@@ -97,7 +97,9 @@ Structured Programming Language course project in C, and my personal portfolio w
 </p>
 
 🐍 Contribution Snake
-<p align="center"> <img src="https://raw.githubusercontent.com/Sifat049/Sifat049/output/github-contribution-grid-snake-dark.svg" /> </p>
+ 
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1&pause=1000&color=8B5CF6&center=true&vCenter=true&repeat=false&width=560&height=52&lines=Activity" alt="Activity"/></div>
+
 
 <p align="center">
 <img src="https://streak-stats.demolab.com?user=Sifat049&theme=tokyonight&hide_border=true&border_radius=12" alt="streak"/>
@@ -200,6 +202,7 @@ diff
   <img src="https://github-profile-trophy.vercel.app/?username=Sifat049&no-frame=true" />
 </p>
 
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=26&duration=1&pause=1000&color=8B5CF6&center=true&vCenter=true&repeat=false&width=560&height=52&lines=Activity" alt="Activity"/></div>
 
 🎮 Hacker Mindset
 
